@@ -1419,7 +1419,7 @@ This repo's `.github/hooks/session-start-check.json`:
 }
 ```
 
-This repo uses `sessionStart` for a small project-state check. It validates that core guidance files such as `README.md`, `AGENTS.md`, `CLAUDE.md`, and `.github/copilot-instructions.md` still exist. The script writes only to stderr, so it adds nothing to the agent's context. A `sessionStart` hook can inject context by printing JSON with an `additionalContext` field.
+This repo uses `sessionStart` for a small project-state check. The script runs the same check as the Claude Code and Codex hooks and prints the result as JSON with an `additionalContext` field, because that is the only `sessionStart` output Copilot reads.
 
 ---
 
@@ -1616,7 +1616,7 @@ if result="$(bash .claude/skills/validate-learning-repo/scripts/check-required-f
   echo "Session-start check passed: required repo files and AGENTS.md commands are present."
 else
   echo "Session-start check failed:"
-  echo "$result" | grep '^MISSING' || true
+  echo "$result" | grep -E '^(MISSING|DIFFERS)' || true
   echo "Fix these before relying on the repo guidance."
 fi
 ```

@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+# Paths below are relative to the repo root, four levels up from this script.
+cd "$(dirname "${BASH_SOURCE[0]}")/../../../.."
+
 required_files=(
   "README.md"
   "LEARN.md"
@@ -56,8 +59,13 @@ done
 for file in index.html styles.css app.js; do
   if cmp -s "src/$file" "docs/$file"; then
     echo "OK: docs/$file matches src/$file"
+  elif [ -e "src/$file" ] && [ -e "docs/$file" ]; then
+    echo "DIFFERS: docs/$file does not match src/$file"
+    missing=1
   else
-    echo "MISSING: docs/$file matches src/$file"
+    for copy in "src/$file" "docs/$file"; do
+      [ -e "$copy" ] || echo "MISSING: $copy"
+    done
     missing=1
   fi
 done

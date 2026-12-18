@@ -9,6 +9,6 @@ if result="$(bash .claude/skills/validate-learning-repo/scripts/check-required-f
   echo "Session-start check passed: required repo files and AGENTS.md commands are present."
 else
   echo "Session-start check failed:"
-  echo "$result" | grep '^MISSING' || true
+  echo "$result" | grep -E '^(MISSING|DIFFERS)' || true
   echo "Fix these before relying on the repo guidance."
 fi

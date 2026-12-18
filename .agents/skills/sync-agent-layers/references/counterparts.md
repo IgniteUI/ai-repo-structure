@@ -14,7 +14,7 @@ Files in the same row do the same job for a different tool.
 
 ## Intentional differences
 
-- The Claude and Codex hooks add a one-line check result to the context. The Copilot hook only checks files, because Copilot reads `sessionStart` output only as JSON `additionalContext`.
+- All three hooks add the same check result to the context. The Copilot script wraps it as JSON `additionalContext`, because that is the only `sessionStart` output Copilot reads.
 - The Claude hook runs on every session source (empty matcher). The Codex hook runs only on `startup`, so it does not repeat the check after a resume, clear, or compact.
 - The Codex agent name uses underscores, as in the official Codex examples. The Claude and Copilot agents use hyphens.
 - Claude and Copilot agents list allowed tools. Codex agents have no tool list.
