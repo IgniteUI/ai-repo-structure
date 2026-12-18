@@ -24,7 +24,7 @@ Use this skill for pull requests that change the repository’s AI structure, in
    - incorrect or stale file paths
    - examples that do not match the repo
    - invalid or weak frontmatter
-   - mixed-up responsibilities between Claude, GitHub, and shared layers
+   - mixed-up responsibilities between Claude, GitHub, Codex, and shared layers
    - missing updates to related examples
 5. Write the result using `assets/review-template.md`.
 

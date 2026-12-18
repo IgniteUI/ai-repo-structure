@@ -18,7 +18,7 @@ Claude Code reads the import first, then the sections below. Without a `CLAUDE.m
 - Example: `.claude/rules/repo-learning.md` applies only to teaching content such as `README.md`, `LEARN.md`, and `docs/**/*.md`.
 
 ## Subagents (`.claude/agents/`)
-- `learning-repo-maintainer` keeps teaching content aligned with the real files. Delegate to it for changes to `README.md`, `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.github/`, or `skills/`.
+- `learning-repo-maintainer` keeps teaching content aligned with the real files. Delegate to it for changes to `README.md`, `LEARN.md`, `AGENTS.md`, `CLAUDE.md`, `.claude/`, `.github/`, `.codex/`, `.agents/`, or `skills/`.
 - It runs in its own context with its own tool list, and preloads the `validate-learning-repo` skill through its `skills` field.
 - Add a new subagent only for a repeated role with a clearly different focus or tool set.
 

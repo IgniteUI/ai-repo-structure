@@ -19,5 +19,5 @@
 ## Teaching quality
 - Are examples concrete instead of generic?
 - Are explanations tied to this repository's actual structure?
-- Are equivalent Claude and GitHub concepts clearly separated?
+- Are equivalent Claude, GitHub, and Codex concepts clearly separated?
 - Does the repo practice match what it teaches in `README.md`, `LEARN.md`, and `AGENTS.md`, including required sections and commands?

@@ -1,6 +1,6 @@
 ---
 name: learning-repo-maintainer
-description: Maintains this repository as a real teaching repo for AI-enabled project structure. Use proactively when changes affect README.md, AGENTS.md, CLAUDE.md, .claude/, .github/, .codex/, .agents/, or skills/.
+description: Maintains this repository as a real teaching repo for AI-enabled project structure. Use proactively when changes affect README.md, LEARN.md, AGENTS.md, CLAUDE.md, .claude/, .github/, .codex/, .agents/, or skills/.
 tools: Read, Edit, Write, Grep, Glob, Bash
 model: sonnet
 skills:

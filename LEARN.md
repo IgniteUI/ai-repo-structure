@@ -1848,7 +1848,7 @@ This repo shows one maintainer setup in three tools. When one layer changes, dec
 
 # A good rollout order
 
-If you are adding this to a real repo, use this order:
+If you are adding this to a real repo, use this order. Steps 1 and 2 are enough to start, because Claude Code, GitHub Copilot, and Codex all read `AGENTS.md` in supported versions and surfaces. Every later step is optional: add a tool-specific step only for a tool you use, and only when a real need appears.
 
 1. `README.md`
 2. `AGENTS.md`

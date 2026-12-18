@@ -55,7 +55,7 @@ This repository is split into a few layers that do different jobs.
 ## Hooks and support scripts
 
 - `scripts/hooks/`
-  Small deterministic scripts used by Claude or Copilot hook configs.
+  Small deterministic scripts used by Claude Code, Copilot, and Codex hook configs.
 
 ## Adoption rule
 

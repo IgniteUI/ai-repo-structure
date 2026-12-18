@@ -67,7 +67,7 @@ Before finishing work:
 
 ## Pull request guidance
 - Explain what changed and why.
-- Mention whether the change affects Claude, Copilot, or external skills.
+- Mention whether the change affects Claude, Copilot, Codex, or external skills.
 - Include doc updates when repo structure changes.
 
 ## Boundaries

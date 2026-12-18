@@ -1,13 +1,13 @@
 ---
 name: use-this-repo
-description: Explain this repository's AI structure, what each layer and file is for, and how the Claude, GitHub/Copilot, and shared skill layers fit together. Use when someone asks what this repo is, how its layers connect, or which file does which job. For copying or adapting the structure into another project, use adopt-this-repo instead.
+description: Explain this repository's AI structure, what each layer and file is for, and how the Claude, GitHub/Copilot, Codex, and shared skill layers fit together. Use when someone asks what this repo is, how its layers connect, or which file does which job. For copying or adapting the structure into another project, use adopt-this-repo instead.
 ---
 
 # Use this repo
 
 Use this skill when the user wants to:
 - understand what this repository is for
-- learn how the Claude, GitHub, and shared skill layers fit together
+- learn how the Claude, GitHub, Codex, and shared skill layers fit together
 
 ## What this repository is
 This repository is a practical learning repo for AI-enabled project structure.

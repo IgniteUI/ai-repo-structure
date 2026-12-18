@@ -70,4 +70,6 @@ Use this layer for:
 - `CLAUDE.md` explains how Claude should work in the repo
 - `.claude/` contains internal Claude building blocks
 - `.github/` contains internal GitHub/Copilot building blocks
+- `.codex/` contains internal Codex building blocks
+- `.agents/skills/` contains maintainer skills that Codex and Copilot share
 - `skills/` contains external/shared skills for consumers of the repo

@@ -2,7 +2,7 @@
 
 Thanks for contributing to `ai-repo-structure`.
 
-This repository is both:
+This repository is all of these:
 
 - a template repo
 - a reference implementation
@@ -107,7 +107,7 @@ In your pull request, explain:
 
 - what changed
 - why it changed
-- whether it affects Claude, Copilot, shared skills, or root instruction files
+- whether it affects Claude, Copilot, Codex, shared skills, or root instruction files
 
 ## Large changes
 
