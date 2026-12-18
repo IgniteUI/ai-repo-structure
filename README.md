@@ -147,7 +147,7 @@ git clone https://github.com/IgniteUI/ai-repo-structure.git
 
 Then pick a path.
 
-**1. Learn the structure.** Read [LEARN.md](./LEARN.md). Each module explains one file type and gives you a template and a real example from this repo.
+**1. Learn the structure.** Read [LEARN.md](./LEARN.md). Each module explains one file type and gives you a template and an example, from this repo or from a typical app repo.
 
 **2. Copy the minimal setup.** Most repos only need `README.md` and `AGENTS.md` to start. Claude Code, GitHub Copilot, and Codex all read `AGENTS.md`, so it is the only instruction file you need. Add tool-specific configuration only for the tools you use.
 
@@ -175,7 +175,7 @@ It returns a plan split into must-have, good-to-have, and optional, with what to
 
 ## The course
 
-[LEARN.md](./LEARN.md) is a practical course with 17 modules. Every module covers what the file is for, how to write its description, best practices, a **copyable template**, and a **real example** from this repository.
+[LEARN.md](./LEARN.md) is a practical course with 17 modules. Every module covers what the file is for, how to write its description, best practices, a **copyable template**, and an **example**. Examples are taken from this repository's own files, or are generic examples for a typical app repo that link to this repository's version.
 
 | Area | Modules |
 | --- | --- |

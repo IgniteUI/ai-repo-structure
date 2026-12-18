@@ -238,7 +238,9 @@ Brief explanation of the main layers.
 Suggested reading order.
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`README.md`](./README.md).
 
 ```md
 # AI-Enabled Web App Repo
@@ -358,7 +360,9 @@ Main tests live in <path>.
 - Do not rewrite broad areas unless asked.
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`AGENTS.md`](./AGENTS.md).
 
 ```md
 # AGENTS.md
@@ -461,7 +465,9 @@ This is a <type of repo>.
 - Use hooks only for deterministic automation.
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`CLAUDE.md`](./CLAUDE.md).
 
 ```md
 # CLAUDE.md
@@ -557,7 +563,9 @@ Explain the scope.
 - clear anti-pattern
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.claude/rules/repo-learning.md`](./.claude/rules/repo-learning.md).
 
 ```md
 ---
@@ -654,7 +662,9 @@ Do not:
 - anti-pattern
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.claude/agents/learning-repo-maintainer.md`](./.claude/agents/learning-repo-maintainer.md).
 
 ```md
 ---
@@ -769,7 +779,9 @@ Describe the final output.
 - scripts/<file>
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.claude/skills/validate-learning-repo/SKILL.md`](./.claude/skills/validate-learning-repo/SKILL.md).
 
 ```md
 ---
@@ -830,7 +842,7 @@ A concise review with:
 - item
 ```
 
-#### Real example for `assets/review-template.md`
+#### Example for `assets/review-template.md`
 
 ```md
 # Review summary
@@ -924,7 +936,9 @@ This repo keeps its secrets boundary as guidance in `AGENTS.md`. The snippet sho
 }
 ```
 
-## Real example
+## Example from this repository
+
+This repo's `.claude/settings.json`, without its `$schema` line:
 
 ```json
 {
@@ -1006,7 +1020,9 @@ Do not:
 - add heavy dependencies without need
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.github/copilot-instructions.md`](./.github/copilot-instructions.md).
 
 ```md
 This repository is a TypeScript web application with automated tests.
@@ -1074,7 +1090,9 @@ Avoid:
 - this
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.github/instructions/learning-content.instructions.md`](./.github/instructions/learning-content.instructions.md).
 
 ```md
 ---
@@ -1155,7 +1173,9 @@ Do not:
 - anti-pattern
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.github/agents/learning-repo-maintainer.agent.md`](./.github/agents/learning-repo-maintainer.agent.md).
 
 ```md
 ---
@@ -1247,7 +1267,9 @@ What this workflow does.
 What the result should look like.
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`.github/skills/review-learning-repo-pr/SKILL.md`](./.github/skills/review-learning-repo-pr/SKILL.md).
 
 ```md
 ---
@@ -1299,7 +1321,7 @@ A short review containing:
 - item
 ```
 
-### Supporting file real example for `assets/review-template.md`
+### Supporting file example for `assets/review-template.md`
 
 ```md
 # Test review
@@ -1377,7 +1399,9 @@ Do not use hooks for:
 }
 ```
 
-## Real example
+## Example from this repository
+
+This repo's `.github/hooks/session-start-check.json`:
 
 ```json
 {
@@ -1462,7 +1486,9 @@ What the user gets.
 - scripts/<file>
 ```
 
-## Real example
+## Example
+
+A generic example, not a file in this repository. This repository's own version is [`skills/adopt-this-repo/SKILL.md`](./skills/adopt-this-repo/SKILL.md).
 
 ```md
 ---
@@ -1510,7 +1536,7 @@ A short adoption plan that says:
 - item
 ```
 
-### Real example for `assets/adoption-plan-template.md`
+### Example for `assets/adoption-plan-template.md`
 
 ```md
 # Adoption plan
@@ -1574,7 +1600,7 @@ Avoid:
 echo "Short safe context goes here"
 ```
 
-## Real example
+## Example from this repository
 
 This repo's `scripts/hooks/session-start-context.sh`, shared by the Claude Code and Codex hooks:
 
@@ -1638,7 +1664,7 @@ Do not:
 """
 ```
 
-## Real example
+## Example from this repository
 
 This repo's `.codex/agents/learning_repo_maintainer.toml`:
 
@@ -1708,7 +1734,9 @@ The description around a hook should explain:
 }
 ```
 
-## Real example
+## Example from this repository
+
+This repo's `.codex/hooks.json`:
 
 ```json
 {
@@ -1786,7 +1814,7 @@ description: <What the workflow does>. Use when <situation>.
 What the result should look like.
 ```
 
-## Real example
+## Example from this repository
 
 This repo's `.agents/skills/sync-agent-layers/SKILL.md` keeps the three tool layers aligned:
 
