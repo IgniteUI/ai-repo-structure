@@ -25,12 +25,9 @@ Copy the smallest useful structure into your own repo first.
 A good minimal adoption path is:
 
 - `README.md`
-- `AGENTS.md`
-- `CLAUDE.md`
-- `.claude/`
-- `.github/`
+- `AGENTS.md`, which Claude Code, GitHub Copilot, and Codex all read
 
-For a Codex-only repo, `README.md` and `AGENTS.md` are enough to start; add `.codex/` when you need agents or hooks.
+Add `CLAUDE.md` (starting with an `@AGENTS.md` import) or `.github/copilot-instructions.md` only when a tool needs its own guidance. Do not copy this repo's `.claude/`, `.github/`, or `.codex/` folders whole: their agents and skills maintain this repo. Add your own when a real need appears.
 
 Then add shared external `skills/` only when they are useful.
 

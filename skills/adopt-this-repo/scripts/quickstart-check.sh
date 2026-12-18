@@ -15,6 +15,8 @@ must_have_paths=(
 )
 
 good_to_have_paths=(
+  "CLAUDE.md"
+  ".github/copilot-instructions.md"
   ".claude/rules"
   ".github/instructions"
 )
@@ -47,24 +49,13 @@ check_group() {
 echo "Checking target repo: $target"
 echo
 
+# Claude Code, Copilot, and Codex all read AGENTS.md, so it is the only must-have instruction file.
 check_group "Must-have" "${must_have_paths[@]}"
 
-# Minimal level needs one always-on file for the tool in use. Codex reads AGENTS.md directly.
-echo "Must-have (one of)"
-if [ -e "$target/CLAUDE.md" ] || [ -e "$target/.github/copilot-instructions.md" ]; then
-  echo "OK: CLAUDE.md or .github/copilot-instructions.md"
-elif [ "${2:-}" = "--codex-only" ]; then
-  echo "OK: Codex-only repo; AGENTS.md is the always-on file"
-else
-  echo "MISSING: CLAUDE.md or .github/copilot-instructions.md (for a Codex-only repo, re-run with --codex-only)"
-  missing_must_have=1
-fi
-echo
-
 if [ "${2:-}" = "--codex-only" ]; then
-  # Codex scopes guidance with nested AGENTS.md files, not these folders.
+  # Codex scopes guidance with nested AGENTS.md files, not these files and folders.
   echo "Good-to-have"
-  echo "SKIP: .claude/rules and .github/instructions (Codex-only repo)"
+  echo "SKIP: Claude and Copilot files and folders (Codex-only repo)"
   echo
 else
   check_group "Good-to-have" "${good_to_have_paths[@]}"

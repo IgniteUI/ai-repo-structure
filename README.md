@@ -149,11 +149,17 @@ Then pick a path.
 
 **1. Learn the structure.** Read [LEARN.md](./LEARN.md). Each module explains one file type and gives you a template and a real example from this repo.
 
-**2. Copy the minimal setup.** Most repos only need this to start:
+**2. Copy the minimal setup.** Most repos only need `README.md` and `AGENTS.md` to start. Claude Code, GitHub Copilot, and Codex all read `AGENTS.md`, so it is the only instruction file you need. Add tool-specific configuration only for the tools you use.
 
-- `README.md`
-- `AGENTS.md`
-- one always-on file for the tool you use: `CLAUDE.md` or `.github/copilot-instructions.md` (Codex needs none; it reads `AGENTS.md` directly)
+| Setup | Minimal | Optional tool-specific configuration |
+| --- | --- | --- |
+| Shared AI instructions | `README.md`, `AGENTS.md` | `skills/` for repeated user-facing workflows |
+| Claude Code | shared setup only | `CLAUDE.md` starting with an `@AGENTS.md` import; `.claude/` for rules, skills, agents, and hooks |
+| GitHub Copilot | shared setup only | `.github/copilot-instructions.md`; `.github/` for scoped instructions, skills, agents, and hooks |
+| OpenAI Codex | shared setup only | nested `AGENTS.md` files for folder rules; `.codex/` for agents and hooks; `.agents/skills/` for skills |
+| Multiple AI tools | shared setup only | the rows above for each tool you use; `.agents/skills/` for skills that Copilot and Codex both discover |
+
+Also add `CLAUDE.md` or `.github/copilot-instructions.md` when you use Claude Code before v2.1.277 or a Copilot surface that does not read `AGENTS.md`, such as Copilot Chat on GitHub.com or in Visual Studio. Do not copy this repo's `.claude/`, `.github/`, or `.codex/` folders whole: their agents and skills maintain this repo. The [comparison table](#claude-code-vs-github-copilot-vs-openai-codex) shows the exact file for each job.
 
 Start from the templates in [Module 2](./LEARN.md#module-2--agentsmd), [Module 3](./LEARN.md#module-3--claudemd), and [Module 8](./LEARN.md#module-8--github-copilot-repo-wide-instructions). Add rules, agents, skills, and hooks only when a real need appears. The [adoption levels](./skills/adopt-this-repo/references/adoption-levels.md) describe when to move from `minimal` to `practical` or `full`.
 

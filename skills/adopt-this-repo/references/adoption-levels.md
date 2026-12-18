@@ -8,12 +8,9 @@ Use this for most repos first.
 
 - Must-have:
   - `README.md`
-  - `AGENTS.md`
-  - one tool-specific always-on file that matches the tool in use:
-    - `CLAUDE.md`, or
-    - `.github/copilot-instructions.md`, or
-    - none for Codex, which reads `AGENTS.md` directly
+  - `AGENTS.md`, which Claude Code, GitHub Copilot, and Codex all read
 - Good-to-have:
+  - a tool-specific file only when that tool needs its own guidance: `CLAUDE.md` (starting with an `@AGENTS.md` import) or `.github/copilot-instructions.md`. Also add it for Claude Code before v2.1.277, or for Copilot surfaces that do not read `AGENTS.md`, such as Copilot Chat on GitHub.com or in Visual Studio.
   - one scoped instruction file if one part of the repo needs special guidance
 - Optional:
   - `skills/` only if there is one repeated user-facing workflow
@@ -26,7 +23,7 @@ Use this when the team already relies on AI tooling and wants a reusable setup w
 
 - Must-have:
   - everything in `minimal`
-  - both always-on tool-specific files if the team uses both Claude and Copilot
+  - a tool-specific file for each tool the team uses that needs its own guidance
 - Good-to-have:
   - one or two scoped instruction files
   - one shared skill in `skills/`
